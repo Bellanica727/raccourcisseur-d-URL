@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="704ad359-f3d2-4142-9ce6-b82ca2c4fecd" name="Changes" comment="Ajout README aussi deux diagrammes de séquences">
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+    <list default="true" id="704ad359-f3d2-4142-9ce6-b82ca2c4fecd" name="Changes" comment="Quelques modifications dans README">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/liens.mv.db" beforeDir="false" afterPath="$PROJECT_DIR$/data/liens.mv.db" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -72,7 +73,7 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="JUnit.LienServiceTest.codeInexistant">
+  <component name="RunManager">
     <configuration name="LienServiceTest.codeInexistant" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="RaccourcisseurURL" />
       <option name="PACKAGE_NAME" value="" />
@@ -127,7 +128,7 @@
       <option name="presentableId" value="Default" />
       <updated>1798493552137</updated>
       <workItem from="1798493555175" duration="3362000" />
-      <workItem from="1798574122060" duration="20803000" />
+      <workItem from="1798574122060" duration="21137000" />
     </task>
     <task id="LOCAL-00001" summary="Ajout du modèle Lien">
       <option name="closed" value="true" />
@@ -217,7 +218,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798703713348</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="Quelques modifications dans README">
+      <option name="closed" value="true" />
+      <created>1798703913624</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1798703913624</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -235,6 +244,7 @@
     <MESSAGE value="Quelques modification dans BaseDeDonnees" />
     <MESSAGE value="Ajout LienServiceTest pour tester" />
     <MESSAGE value="Ajout README aussi deux diagrammes de séquences" />
-    <option name="LAST_COMMIT_MESSAGE" value="Ajout README aussi deux diagrammes de séquences" />
+    <MESSAGE value="Quelques modifications dans README" />
+    <option name="LAST_COMMIT_MESSAGE" value="Quelques modifications dans README" />
   </component>
 </project>
