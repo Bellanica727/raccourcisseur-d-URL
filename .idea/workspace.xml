@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="704ad359-f3d2-4142-9ce6-b82ca2c4fecd" name="Changes" comment="Ajout du LienDAO (insertion, recherche par code, compteur de clics)">
+    <list default="true" id="704ad359-f3d2-4142-9ce6-b82ca2c4fecd" name="Changes" comment="Ajout du LienService (validation, génération du code, redirection)">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/exception/LienIntrouvableException.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/exception/LienIntrouvableException.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/service/LienService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/service/LienService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/example/dto/CreationDeLien.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/example/dto/CreationDeLien.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -76,7 +75,7 @@
       <option name="presentableId" value="Default" />
       <updated>1798493552137</updated>
       <workItem from="1798493555175" duration="3362000" />
-      <workItem from="1798574122060" duration="12528000" />
+      <workItem from="1798574122060" duration="14847000" />
     </task>
     <task id="LOCAL-00001" summary="Ajout du modèle Lien">
       <option name="closed" value="true" />
@@ -102,7 +101,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798604998322</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Ajout du LienService (validation, génération du code, redirection)">
+      <option name="closed" value="true" />
+      <created>1798658488800</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1798658488800</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -112,6 +119,7 @@
     <MESSAGE value="Ajout du modèle Lien" />
     <MESSAGE value="Ajout de la base de données H2 avec HikariCP" />
     <MESSAGE value="Ajout du LienDAO (insertion, recherche par code, compteur de clics)" />
-    <option name="LAST_COMMIT_MESSAGE" value="Ajout du LienDAO (insertion, recherche par code, compteur de clics)" />
+    <MESSAGE value="Ajout du LienService (validation, génération du code, redirection)" />
+    <option name="LAST_COMMIT_MESSAGE" value="Ajout du LienService (validation, génération du code, redirection)" />
   </component>
 </project>
