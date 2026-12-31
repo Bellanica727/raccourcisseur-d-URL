@@ -12,10 +12,13 @@ public class BaseDeDonnees {
 
     private final HikariDataSource dataSource;
 
-    public BaseDeDonnees() throws SQLException {
-        HikariConfig config = new HikariConfig();
+    public BaseDeDonnees() {
+        this("jdbc:h2:file:./data/liens");
+    }
 
-        config.setJdbcUrl("jdbc:h2:file:./data/liens");
+    public BaseDeDonnees(String url) {
+        HikariConfig config = new HikariConfig();
+        config.setJdbcUrl(url);
         config.setUsername("sa");
         config.setPassword("");
 
@@ -39,7 +42,7 @@ public class BaseDeDonnees {
     }
 
     // Création table
-    private void creerTable() throws SQLException {
+    private void creerTable() {
         try (Connection conn = getConnection();
              Statement stmt = conn.createStatement()) {
 
