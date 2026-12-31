@@ -42,5 +42,10 @@ Réponse (le code est généré au hasard) :
 ## Tests
 Exécuter `LienServiceTest` dans IntelliJ. Les tests utilisent une base H2 en mémoire.
 
-![Diagramme de création d'un lien](DiagrammesDesSequences/CreationLienCourt.png)
-![Diagramme de redirection et comptage des clics](DiagrammesDesSequences/RedirectionEtComptagedesClics.png)
+## Diagrammes de séquence
+
+### Création d'un lien court
+![Création d'un lien court](DiagrammesDesSequences/CreationLienCourt.png)
+
+### Redirection et comptage des clics
+![Redirection et comptage des clics](DiagrammesDesSequences/RedirectionEtComptagedesClics.png)
