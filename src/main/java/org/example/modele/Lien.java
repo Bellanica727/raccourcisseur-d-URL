@@ -12,6 +12,8 @@ public class Lien {
     public Lien(String code, String urlOriginale) {
         this.code = code;
         this.urlOriginale = urlOriginale;
+        this.nbClics = 0;
+        this.dateCreation = LocalDateTime.now();
     }
 
     // Pour relire un lien qui existe déjà dans la base
@@ -19,7 +21,7 @@ public class Lien {
         this.id = id;
         this.code = code;
         this.urlOriginale = urlOriginale;
-        this.nbClics = nbClics;
+        this.nbClics = 0;
         this.dateCreation = dateCreation;
     }
 
